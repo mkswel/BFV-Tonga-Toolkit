@@ -5,17 +5,17 @@
 | 遇到的问题 | 下载 | 当前进度 |
 | --- | --- | --- |
 | 部署时主武器、瞄具等替换列表空白 | [Tonga.dll V5](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Loadout-V5.zip) · [安装与排查](docs/Loadout.md) | **已实机验证**。在原生菜单中恢复显示和选择 |
-| 房间已上线，刷新或搜索却找不到排在后面的房间 | [Tonga-AllPages 1.0](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip) · [操作与原理](docs/AllPages.md) | **分页修复已完成**。两页共 161 条房间的目录回放通过 |
-| 同一局域网内能查到房间，加入时失败或掉线 | [Longa BFV 0.2.1](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) · [双机使用方法](docs/Longa.md) | **实验版**。查房和传输测试通过，仍需真实双机对局验证 |
-| 安装或更新人机插件 | [Tonga-Bots-Deploy.7z](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z) | 由 [DmTomHL](https://github.com/DmTomHL) 提供的部署脚本整合包，原样收录 |
+| 房间已上线，刷新或搜索却找不到排在后面的房间 | [Tonga-AllPages 1.0](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip) · [操作与原理](docs/AllPages.md) | **房间展示不全bug修复** |
+| 同一局域网内能查到房间，加入时失败或掉线 | [Longa BFV 0.2.1](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) · [双机使用方法](docs/Longa.md) | **实验版局域网联机**  |
+| 安装或更新人机插件 | [Tonga-Bots-Deploy.7z](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z) | 由 [DmTomHL](https://www.bilibili.com/video/BV1uJCCzhEUK/?spm_id_from=333.337.search-card.all.click&vd_source=7799e37e8de82099a15245a373aac5ae) 提供的部署脚本整合包，原样收录 |
 
 [全部发布文件](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.18) · [四个下载包的 SHA-256 校验值](SHA256SUMS.txt)
 
 ## 人机插件安装与更新
 
 完整解压 `Tonga-Bots-Deploy.7z`，阅读包内 `README.txt`，退出游戏并备份已有插件设置。首次安装运行 `一键部署_Tonga-Bots.bat`，更新运行 `一键更新_Tonga-Bots.bat`。有多个游戏目录时核对所选位置。在线更新获取的 [Tonga-Bots](https://github.com/MarneBF/Tonga-Bots) 可能比内置版本新。已检查压缩包能完整读取，未运行第三方脚本。
-
-包内附带的是原版启动器。需要分页功能时请使用单独下载的 AllPages。若开图后没有人机，检查服务端日志中的插件目录。设置 `-Server.InstancePath` 后，服务端会去指定实例的 `plugins` 子目录找插件。若日志路径在空格处截断，且只用默认游戏目录，请移除该参数及其路径，再重新主持。
+来自b站网友DM_TomHE的链接。官方仓库地址：https://github.com/MarneBF/Tonga-Bots
+注：这个压缩包内附带的是原版启动器，如果遇到未搜到房间的bug时请使用单独下载的 Tonga-AllPages-1.0。
 
 ## 仍待解决
 
