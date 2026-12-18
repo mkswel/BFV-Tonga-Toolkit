@@ -9,13 +9,11 @@
 | 同一局域网内能查到房间，加入时失败或掉线 | [Longa BFV 0.2.1](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) · [双机使用方法](docs/Longa.md) | **实验版**局域网联机功能实现  |
 | 安装或更新人机插件 | [Tonga-Bots-Deploy.7z](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z) | 由 [DmTomHL](https://www.bilibili.com/video/BV1uJCCzhEUK/?spm_id_from=333.337.search-card.all.click&vd_source=7799e37e8de82099a15245a373aac5ae) 提供的部署脚本整合包，原样收录 |
 
-[全部发布文件](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.18)
+[全部发布文件](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.18)安装或更新人机插件整合包
 
-## 人机插件安装与更新
+## 关于如何使用
 
-完整解压 `Tonga-Bots-Deploy.7z`，阅读包内 `README.txt`，退出游戏并备份已有插件设置。首次安装运行 `一键部署_Tonga-Bots.bat`，更新运行 `一键更新_Tonga-Bots.bat`。有多个游戏目录时核对所选位置。在线更新获取的 [Tonga-Bots](https://github.com/MarneBF/Tonga-Bots) 可能比内置版本新。已检查压缩包能完整读取，未运行第三方脚本。
-来自b站网友DM_TomHE的链接。官方仓库地址：https://github.com/MarneBF/Tonga-Bots
-注：这个压缩包内附带的是原版启动器，如果遇到未搜到房间的bug时请使用单独下载的 Tonga-AllPages-1.0。
+1、首先使用[Tonga-Bots-Deploy.7z](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z)
 
 ## 仍待解决
 
