@@ -12,17 +12,27 @@
 [全部发布文件](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.18)
 
 ## 从头开始跟你的朋友进行局域网联机
+
 **如何创建局域网房间**：
+
 1、首先使用[安装或更新人机插件整合包](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z)一键安装（更新）tonga-bots插件
+
 2、打开[Tonga-AllPages 1.0](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip)中的启动器TongaLauncher，右下角修改语言，点击**可用更新**并下载安装，安装完成后关闭TongaLauncher。
+
 3、将%APPDATA%\TONGA\Tonga.dll这个文件替换成[Tonga.dll V5](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Loadout-V5.zip)
+
 4、再次打开TongaLauncher，点击**启动TONGA**，点击**开始游戏**，等待一段时间后选择**主持游戏**，设置好房间名、地图等配置后，点击**下一张地图**开房。
+
 5、打开[Longa BFV 0.2.1](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip)中的LongaLAN程序，点击**开启局域网分享**，并复制IP地址和房号给你的朋友，然后进图等待你的朋友加入。
 
 **如何参与局域网联机**
+
 1、同房主的前三个步骤
+
 2、打开TongaLauncher，点击**启动TONGA**，点击**全页服务器**，找到房主开的房间，点击进入
+
 3、打开[Longa BFV 0.2.1](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip)中的LongaLAN程序，可以通过点击**接收广播**或输入房主发给你的IP地址，然后输入房主发给你的房号，点击**核对房间**
+
 4、核对通过后，点击**启动本局内网路由**，等待路由稳定后，回到房主开的房间，点击**开始游戏**，等待启动完成后点击**连接**
 
 ## 仍待解决
