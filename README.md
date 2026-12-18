@@ -9,7 +9,7 @@
 | 同一局域网内能查到房间，加入时失败或掉线 | [Longa BFV 0.2.1](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) · [双机使用方法](docs/Longa.md) | **实验版**局域网联机功能实现  |
 | 安装或更新人机插件 | [Tonga-Bots-Deploy.7z](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z) | 由 [DmTomHL](https://www.bilibili.com/video/BV1uJCCzhEUK/?spm_id_from=333.337.search-card.all.click&vd_source=7799e37e8de82099a15245a373aac5ae) 提供的部署脚本整合包，原样收录 |
 
-[全部发布文件](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.18) · [四个下载包的 SHA-256 校验值](SHA256SUMS.txt)
+[全部发布文件](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.18)
 
 ## 人机插件安装与更新
 
