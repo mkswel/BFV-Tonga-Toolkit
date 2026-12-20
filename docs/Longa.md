@@ -12,7 +12,7 @@
 
 2、打开[Tonga-AllPages 1.0](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip)中的启动器TongaLauncher，右下角修改语言，点击**可用更新**并下载安装，安装完成后关闭TongaLauncher。
 
-3、将%APPDATA%\TONGA\Tonga.dll这个文件替换成[Tonga.dll V5](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Loadout-V5.zip)
+3、退出游戏和启动器，备份 `%APPDATA%\TONGA\Tonga.dll`，再从 [V8](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.20/Tonga-Loadout-V8.zip) 或 [V5](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Loadout-V5.zip) 中选一个版本，放入解压得到的 `Tonga.dll`。已有备份和 `Profiles` 目录请保留。详见 [V8 安装与回退说明](Loadout-V8.md) 或 [V5 原说明](Loadout.md)。
 
 4、再次打开TongaLauncher，点击**启动TONGA**，点击**开始游戏**，等待一段时间后选择**主持游戏**，设置好房间名、地图等配置后，点击**下一张地图**开房。
 
