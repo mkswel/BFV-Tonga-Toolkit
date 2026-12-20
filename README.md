@@ -6,8 +6,7 @@
 
 | 遇到的问题 | 下载 | 当前进度 |
 | --- | --- | --- |
-| 武器与配件列表空白、换房或重启后配装丢失、突破模式兵力设置无效 | [Tonga.dll V8](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.20/Tonga-Loadout-V8.zip) · [安装、验证与回退](docs/Loadout-V8.md) | 包含 V5 的菜单修复。硫磺岛突破兵力已实测，部分规则仍有同步问题 |
-| 只需要恢复武器和配件列表 | [Tonga.dll V5](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Loadout-V5.zip) · [原版说明](docs/Loadout.md) | 保留 V5 原发布包，适合仅需菜单修复或希望回退的玩家 |
+| 武器与配件列表空白、换房或重启后配装丢失、突破模式兵力设置无效 | [Tonga.dll V8](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.20/Tonga-Loadout-V8.zip) · [安装、验证与回退](docs/Loadout-V8.md) | 部分验证 |
 | 房间已上线，刷新或搜索却找不到排在后面的房间 | [Tonga-AllPages 1.0](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip) · [操作与原理](docs/AllPages.md) | 修复了已知的房间展示不全、有时可能搜不到房间的问题 |
 | 同一局域网内能查到房间，加入时失败或掉线 | [Longa BFV 0.2.1](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) · [双机使用方法](docs/Longa.md) | **实验版**局域网联机功能实现  |
 | 安装或更新人机插件 | [Tonga-Bots-Deploy.7z](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z) | 由DmTomHL在b站的[安装教程](https://www.bilibili.com/video/BV1uJCCzhEUK/?spm_id_from=333.337.search-card.all.click&vd_source=7799e37e8de82099a15245a373aac5ae) 提供的部署脚本整合包，原样收录 |
