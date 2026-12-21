@@ -1,23 +1,40 @@
-# 源码与复现
+# 源码与可复现构建
 
-这里收录三个指定发布版本的修复源码、构建入口和离线测试。原有 Releases 和下载包保持不变。
+本目录面向开发者与希望自行审计、复现发布产物的用户，收录了三个发布组件的修复源码、构建脚本与离线测试。**普通玩家无需自行编译，直接前往 [Releases](https://github.com/mkswel/Tonga-fix-2026/releases) 下载成品压缩包即可。**
 
-| 目录 | 对应版本 | 构建方式 |
-| --- | --- | --- |
-| [Longa-BFV-0.2.1](Longa-BFV-0.2.1) | 好友联机整合包里的原版 0.2.1 | 编译完整 C# 程序，复用发布包里的网络组件 |
-| [Tonga-AllPages-1.0](Tonga-AllPages-1.0) | 全页服务器列表启动器 1.0 | 编译分页模块，应用到指定原版启动器的副本 |
-| [Tonga-Rules-V8](Tonga-Rules-V8) | 已发布 Tonga.dll V8 | 从指定原版 DLL 依次生成 V6、V7、V8 |
+---
 
-AllPages 和 V8 包含新增模块的源码及二进制修改脚本。两者需要使用者自行提供匹配的原版文件，不能从这些源码独立编译整个原版 Tonga。各目录的 README 列出输入哈希、依赖、命令和验证边界。
+## 目录一览
 
-## 构建环境
+| 目录 | 对应发布包 | 构建方式 | 复现标准 |
+| --- | --- | --- | --- |
+| [Longa-BFV-0.2.1](Longa-BFV-0.2.1/README.md) | `Longa-BFV-0.2.1.zip` | 编译完整 C# 程序，并复用发布包中的 `engine` 组件 | 源码一致、编译与自检通过（见下方说明） |
+| [Tonga-AllPages-1.0](Tonga-AllPages-1.0/README.md) | `Tonga-AllPages-1.0.zip` | 编译 C 分页模块并修补指定原版 `TongaLauncher.exe` 副本 | 与发布版 `TongaLauncher.exe` **逐字节一致** |
+| [Tonga-Rules-V8](Tonga-Rules-V8/README.md) | `Tonga-Loadout-V8.zip` | 从指定原版 `Tonga.dll` 依次构建 V6 → V7 → V8 | 与发布版 `Tonga.dll` **逐字节一致** |
 
-本次验证使用 Windows x64、Python 3.11.5、LLVM/Clang 18.1.8。C# 编译使用 Windows 中的 .NET Framework 编译器。可选的仿真回归测试使用 Unicorn 2.1.4。
+- 详细的离线构建与回归验证记录见 [VERIFICATION.md](VERIFICATION.md)。
+- **关于构建输入**：`Tonga-AllPages-1.0` 和 `Tonga-Rules-V8` 提供的是新增补丁模块源码与二进制修补脚本，构建时需要用户自行提供哈希匹配的原版 Tonga 文件（不会修改输入文件，也无法脱离原版独立编译整个 Tonga）。
 
-AllPages、V8 的构建入口会检查产物是否与已发布文件的 SHA-256 完全一致。旧版 C# 编译器生成新的时间戳和模块标识，Longa 以源码一致、编译通过和测试通过作为复现依据，不承诺整个 EXE 的哈希一致。
+---
 
-## 第三方与授权
+## 通用构建环境
 
-源码公开不改变 Tonga、BFV 或第三方组件的原有权利。此目录不包含原版 Tonga 启动器、原版 DLL 或游戏文件，也未替原作者授予额外许可。
+已验证的可复现工具链：
 
-Longa 使用的 sing-box 保持发布包中的原始版本。它的上游来源、版本、许可证和源码归档信息见下载包的 engine/NOTICE.txt、LICENSE、GPL-3.0.txt 和 sing-box-src.tar.gz。构建脚本会检查这些配套文件，不在源码目录重复上传该组件。
+- **操作系统**：Windows 10 / 11 x64
+- **Python**：3.11.5（用于运行各组件 `build.py` 与测试脚本）
+- **C / 汇编工具链**：LLVM / Clang `18.1.8`（含 `clang` 与 `lld-link`，用于 AllPages 与 V8 的逐字节复现）
+- **C# 编译器**：Windows 自带 `.NET Framework 4.8` 编译器（`Framework64/v4.0.30319/csc.exe`，用于 Longa）
+- **可选仿真依赖**：`unicorn==2.1.4`（仅在运行离线 CPU 仿真回归测试时需要）
+
+### 可复现性说明
+
+- **AllPages 1.0 与 Tonga.dll V8**：构建脚本会自动校验每一步产物的 SHA-256，与对应 Releases 中的二进制完全一致才会通过。
+- **Longa BFV 0.2.1**：旧版 .NET Framework `csc.exe` 每次编译都会写入新的 PE 时间戳和模块标识（MVID），因此重编出的 EXE 哈希与发布版不同属正常现象，以源码一致、编译零警告通过和内置自检通过作为复现依据。
+
+---
+
+## 许可与第三方组件声明
+
+- 公开修复模块源码不改变《战地 5》、Tonga 原版或任何第三方组件的既有版权与许可。本目录不包含原版 `TongaLauncher.exe`、原版 `Tonga.dll` 或任何游戏本体文件。
+- Longa 使用未修改的第三方网络组件 `sing-box 1.14.9`。其上游来源、许可证与对应源码归档完整随 `Longa-BFV-0.2.1.zip` 中的 `engine/` 目录提供（包含 `LICENSE`、`GPL-3.0.txt`、`NOTICE.txt`、`sing-box-src.tar.gz`），源码仓库不重复存放该二进制包；构建脚本在打包时会校验这些文件是否齐全。
