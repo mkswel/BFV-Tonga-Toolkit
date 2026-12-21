@@ -15,7 +15,7 @@
 | **Tonga.dll V9** | 房主点击换边无反应、踢人机时可能闪退，包含 V8 功能 | [Tonga-Admin-V9.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.21/Tonga-Admin-V9.zip) | [安装与验证](docs/Admin-V9.md) | 房主测试版，待实机验证 |
 | **Tonga.dll V8** | 部署界面武器/配件列表空白、换房或重启后配装丢失、突破模式兵力倍率无效、部分房间规则异常 | [Tonga-Loadout-V8.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.20/Tonga-Loadout-V8.zip) | [安装、说明与回退](docs/Loadout-V8.md) | 推荐（含 V5 全部修复，部分房间规则仍在完善） |
 | **Tonga-AllPages 1.0** | 服务器列表只显示第 1 页（最多 100 条），排在后面的房间搜不到 | [Tonga-AllPages-1.0.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip) | [使用与原理](docs/AllPages.md) | 可用（修复分页显示不全问题） |
-| **Longa BFV 0.2.4** | 支持已有双向路由的跨子网联机、PPP /32 网卡和房主分阶段日志 | [Longa-BFV-0.2.4.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.21/Longa-BFV-0.2.4.zip) | [操作与排查](docs/Longa-0.2.4.md) | 双方同版，跨子网实机验证待完成 |
+| **Longa BFV 0.2.4** | 支持已有双向路由的跨子网联机、PPP /32 网卡和房主分阶段日志 | [Longa-BFV-0.2.4.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.21/Longa-BFV-0.2.4.zip) | [操作与排查](docs/Longa-0.2.4.md) | 双方同版，跨子网实机验证完成 |
 | **Tonga-Bots 部署包** | 一键安装或更新 Tonga-Bots 人机插件 | [Tonga-Bots-Deploy.7z](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z) | [B 站原教程（DmTomHL）](https://www.bilibili.com/video/BV1uJCCzhEUK/) | 原样收录（内附原版启动器） |
 
 - **DLL 只选一个版本。** 日常使用推荐 V8。房主需要测试换边和踢人机时可直接安装 V9，好友无需跟着更换 DLL。只需要武器和配件菜单修复可选 [V5](docs/Loadout.md)。
