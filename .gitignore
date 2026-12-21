@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+_build/
+_tools/
+sources/**/release/
+sources/**/work/
+sources/**/engine/
+sources/**/inputs/
+sources/**/*.obj
+sources/**/combined.c
+sources/**/Tonga.dll
+sources/**/manifest.json
+sources/**/test-artifacts/

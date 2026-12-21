@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Preserve the seven original C# source files byte for byte.
+sources/Longa-BFV-0.2.1/src/*.cs -text whitespace=-blank-at-eol

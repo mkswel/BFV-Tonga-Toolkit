@@ -2,6 +2,8 @@
 
 《战地 5》Tonga 的 Windows x64 修复包与局域网联机工具。各组件可按需下载，压缩包内附中文说明。
 
+**[源码与构建复现](sources/README.md)**　提供 Longa 0.2.1、Tonga-AllPages 1.0 和 Tonga.dll V8 的必要源码、构建入口与验证说明。
+
 **[V8 版本更新](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.20)**　新增本地配装保存、突破模式兵力修复和房间规则同步。V5 仍可单独下载。两个版本使用同一个 DLL 文件名，选择其中一个安装即可。
 
 | 遇到的问题 | 下载 | 当前进度 |
