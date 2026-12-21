@@ -1,10 +1,10 @@
-# Tonga-fix-2026
+# BFV-Tonga-Toolkit
 
 《战地 5》（Battlefield V）Tonga 联机修复包与局域网工具合集（Windows x64）。  
 每个组件相互独立，可按需单独下载，也可按下方教程组合使用。
 
 > [!TIP]
-> **普通玩家请从 [Releases](https://github.com/mkswel/Tonga-fix-2026/releases) 下载下方表格中的压缩包**；GitHub 页面自动生成的 `Source code` 压缩包不包含已编译好的 EXE / DLL 文件。
+> **普通玩家请从 [Releases](https://github.com/mkswel/BFV-Tonga-Toolkit/releases) 下载下方表格中的压缩包**；GitHub 页面自动生成的 `Source code` 压缩包不包含已编译好的 EXE / DLL 文件。
 
 ---
 
@@ -12,13 +12,13 @@
 
 | 组件 | 解决的问题 | 推荐下载 | 详细说明 | 当前状态 |
 | --- | --- | --- | --- | --- |
-| **Tonga.dll V8** | 部署界面武器/配件列表空白、换房或重启后配装丢失、突破模式兵力倍率无效、部分房间规则异常 | [Tonga-Loadout-V8.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.20/Tonga-Loadout-V8.zip) | [安装、说明与回退](docs/Loadout-V8.md) | 推荐（含 V5 全部修复，部分房间规则仍在完善） |
-| **Tonga-AllPages 1.0** | 服务器列表只显示第 1 页（最多 100 条），排在后面的房间搜不到 | [Tonga-AllPages-1.0.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip) | [使用与原理](docs/AllPages.md) | 可用（修复分页显示不全问题） |
-| **Longa BFV 0.2.1** | 同一局域网内能搜到好友房间，但加入失败或进图前掉线 | [Longa-BFV-0.2.1.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) | [局域网联机与排查](docs/Longa.md) | 实验版（欢迎反馈实测结果） |
-| **Tonga-Bots 部署包** | 一键安装或更新 Tonga-Bots 人机插件 | [Tonga-Bots-Deploy.7z](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z) | [B 站原教程（DmTomHL）](https://www.bilibili.com/video/BV1uJCCzhEUK/) | 原样收录（内附原版启动器） |
+| **Tonga.dll V8** | 部署界面武器/配件列表空白、换房或重启后配装丢失、突破模式兵力倍率无效、部分房间规则异常 | [Tonga-Loadout-V8.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.20/Tonga-Loadout-V8.zip) | [安装、说明与回退](docs/Loadout-V8.md) | 推荐（含 V5 全部修复，部分房间规则仍在完善） |
+| **Tonga-AllPages 1.0** | 服务器列表只显示第 1 页（最多 100 条），排在后面的房间搜不到 | [Tonga-AllPages-1.0.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip) | [使用与原理](docs/AllPages.md) | 可用（修复分页显示不全问题） |
+| **Longa BFV 0.2.1** | 同一局域网内能搜到好友房间，但加入失败或进图前掉线 | [Longa-BFV-0.2.1.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) | [局域网联机与排查](docs/Longa.md) | 实验版（欢迎反馈实测结果） |
+| **Tonga-Bots 部署包** | 一键安装或更新 Tonga-Bots 人机插件 | [Tonga-Bots-Deploy.7z](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z) | [B 站原教程（DmTomHL）](https://www.bilibili.com/video/BV1uJCCzhEUK/) | 原样收录（内附原版启动器） |
 
-- **关于 V8 与 V5**：V8 已完整包含 V5 的武器/配件菜单修复，并新增本地配装保存、突破模式兵力与房间规则修复。两者共用 `Tonga.dll` 文件名，新用户直接下载 V8 即可；如仅需最精简的菜单修复，可在 [v2026.12.18](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.18) 下载 V5（见 [V5 说明](docs/Loadout.md)）。
-- **其他入口**：[全部发行版本](https://github.com/mkswel/Tonga-fix-2026/releases) · [下载包 SHA-256 校验值](SHA256SUMS.txt) · [源码与可复现构建](sources/README.md)
+- **关于 V8 与 V5**：V8 已完整包含 V5 的武器/配件菜单修复，并新增本地配装保存、突破模式兵力与房间规则修复。两者共用 `Tonga.dll` 文件名，新用户直接下载 V8 即可；如仅需最精简的菜单修复，可在 [v2026.12.18](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/tag/v2026.12.18) 下载 V5（见 [V5 说明](docs/Loadout.md)）。
+- **其他入口**：[全部发行版本](https://github.com/mkswel/BFV-Tonga-Toolkit/releases) · [下载包 SHA-256 校验值](SHA256SUMS.txt) · [源码与可复现构建](sources/README.md)
 
 ---
 
@@ -29,13 +29,13 @@
 ### 一、双方准备工作（房主与好友均需操作）
 
 1. **安装或更新人机插件（可选）**  
-   如果打算加 AI 机器人同玩，先下载并运行 [Tonga-Bots-Deploy.7z](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z) 中的一键部署脚本。
+   如果打算加 AI 机器人同玩，先下载并运行 [Tonga-Bots-Deploy.7z](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Tonga-Bots-Deploy.7z) 中的一键部署脚本。
 2. **解压并更新全页启动器**  
-   将 [Tonga-AllPages-1.0.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip) 解压到**独立文件夹**，运行其中的 `TongaLauncher.exe`。可在右下角切换中文，点击 **可用更新** 完成更新后，**关闭启动器**。
+   将 [Tonga-AllPages-1.0.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip) 解压到**独立文件夹**，运行其中的 `TongaLauncher.exe`。可在右下角切换中文，点击 **可用更新** 完成更新后，**关闭启动器**。
 3. **安装 Tonga.dll V8**  
-   确认游戏和启动器都已完全退出。在文件资源管理器地址栏输入 `%APPDATA%\TONGA`，先将原有的 `Tonga.dll` 备份（如改名为 `Tonga.dll.bak`），再将 [Tonga-Loadout-V8.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.20/Tonga-Loadout-V8.zip) 解压出的 `Tonga.dll` 复制进去。请保留原有备份和 `Profiles` 文件夹。
+   确认游戏和启动器都已完全退出。在文件资源管理器地址栏输入 `%APPDATA%\TONGA`，先将原有的 `Tonga.dll` 备份（如改名为 `Tonga.dll.bak`），再将 [Tonga-Loadout-V8.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.20/Tonga-Loadout-V8.zip) 解压出的 `Tonga.dll` 复制进去。请保留原有备份和 `Profiles` 文件夹。
 4. **准备局域网联机工具**  
-   双方将同一份 [Longa-BFV-0.2.1.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) 完整解压到各自的独立文件夹，务必保留 `LongaLAN.exe` 同级的 `engine` 文件夹。
+   双方将同一份 [Longa-BFV-0.2.1.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) 完整解压到各自的独立文件夹，务必保留 `LongaLAN.exe` 同级的 `engine` 文件夹。
 
 > [!NOTE]
 > 第 2 步的「可用更新」会覆盖 `%APPDATA%\TONGA\Tonga.dll`，因此**务必先更新启动器，再替换 V8 的 `Tonga.dll`**。

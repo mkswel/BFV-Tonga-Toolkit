@@ -1,6 +1,6 @@
 # 源码与可复现构建
 
-本目录面向开发者与希望自行审计、复现发布产物的用户，收录了三个发布组件的修复源码、构建脚本与离线测试。**普通玩家无需自行编译，直接前往 [Releases](https://github.com/mkswel/Tonga-fix-2026/releases) 下载成品压缩包即可。**
+本目录面向开发者与希望自行审计、复现发布产物的用户，收录了三个发布组件的修复源码、构建脚本与离线测试。**普通玩家无需自行编译，直接前往 [Releases](https://github.com/mkswel/BFV-Tonga-Toolkit/releases) 下载成品压缩包即可。**
 
 ---
 

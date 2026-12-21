@@ -2,7 +2,7 @@
 
 **Tonga.dll V8** 是本仓库当前推荐的主力 DLL 修复版，只需替换单个 `Tonga.dll` 即可同时获得 V5 的菜单修复与 V8 新增的本地配装、房间规则修复，无需额外命令、启动参数或插件。
 
-- **下载地址**：[Tonga-Loadout-V8.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.20/Tonga-Loadout-V8.zip)（[v2026.12.20 发布页](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.20)）
+- **下载地址**：[Tonga-Loadout-V8.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.20/Tonga-Loadout-V8.zip)（[v2026.12.20 发布页](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/tag/v2026.12.20)）
 - **升级说明**：已安装 V5 的玩家可直接用 V8 的 `Tonga.dll` 覆盖升级；如仅需最基础的武器与配件菜单修复，可查看 [V5 说明](Loadout.md)。
 
 ---

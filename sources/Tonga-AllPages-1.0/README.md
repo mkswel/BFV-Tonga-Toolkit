@@ -1,6 +1,6 @@
 # Tonga-AllPages 1.0 · 源码构建说明
 
-本目录包含 [Tonga-AllPages-1.0.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip) 的分页补丁源码与二进制修补脚本：`src/pages.c` 实现逐页请求、按房间 ID 去重与结果合并，`src/build.py` 将编译产物修补到原版启动器副本中。
+本目录包含 [Tonga-AllPages-1.0.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip) 的分页补丁源码与二进制修补脚本：`src/pages.c` 实现逐页请求、按房间 ID 去重与结果合并，`src/build.py` 将编译产物修补到原版启动器副本中。
 
 ---
 

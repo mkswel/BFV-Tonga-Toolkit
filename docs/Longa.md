@@ -5,7 +5,7 @@
 > [!TIP]
 > 本页仅介绍 **Longa 工具本身**的使用与排查。如果你需要从零搭建包含人机插件、全页启动器与 V8 配装修复在内的完整联机环境，请先阅读 [首页快速上手指南](../README.md#快速上手从零开始与好友局域网联机)。
 
-- **下载地址**：[Longa-BFV-0.2.1.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip)（[v2026.12.18 发布页](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.18)）
+- **下载地址**：[Longa-BFV-0.2.1.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip)（[v2026.12.18 发布页](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/tag/v2026.12.18)）
 
 ---
 

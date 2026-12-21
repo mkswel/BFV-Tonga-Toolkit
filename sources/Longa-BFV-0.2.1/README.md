@@ -1,6 +1,6 @@
 # Longa BFV 0.2.1 · 源码构建说明
 
-本目录包含 [Longa-BFV-0.2.1.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) 中 `LongaLAN.exe` 的全部 7 份 C# 源码（界面、查房、局域网广播、路由引擎管理与内置自检）以及自动化构建脚本 `build.py`。
+本目录包含 [Longa-BFV-0.2.1.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) 中 `LongaLAN.exe` 的全部 7 份 C# 源码（界面、查房、局域网广播、路由引擎管理与内置自检）以及自动化构建脚本 `build.py`。
 
 ---
 
@@ -8,7 +8,7 @@
 
 1. **构建环境**：Windows 10 / 11 x64、Python 3.11+、`.NET Framework 4.8`。
 2. **C# 编译器**：默认自动查找 `%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe`，也可用 `--compiler` 指定其他路径。
-3. **第三方网络组件目录**：从 [Longa-BFV-0.2.1.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) 中解压出完整的 `engine/` 文件夹（必须包含 `sing-box.exe`、`LICENSE`、`GPL-3.0.txt`、`NOTICE.txt` 和 `sing-box-src.tar.gz`），不要替换为其他版本。
+3. **第三方网络组件目录**：从 [Longa-BFV-0.2.1.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Longa-BFV-0.2.1.zip) 中解压出完整的 `engine/` 文件夹（必须包含 `sing-box.exe`、`LICENSE`、`GPL-3.0.txt`、`NOTICE.txt` 和 `sing-box-src.tar.gz`），不要替换为其他版本。
 
 关键文件 SHA-256 参考：
 

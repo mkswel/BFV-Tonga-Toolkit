@@ -3,7 +3,7 @@
 > [!NOTE]
 > **[Tonga.dll V8](Loadout-V8.md) 已完整包含 V5 的全部菜单修复**，并新增本地配装保存、突破模式兵力修复与房间规则同步。绝大多数玩家请直接使用 V8；仅当你只需要最精简的部署菜单修复时，再选用本版本。
 
-- **下载地址**：[Tonga-Loadout-V5.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-Loadout-V5.zip)（[v2026.12.18 发布页](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.18)）
+- **下载地址**：[Tonga-Loadout-V5.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Tonga-Loadout-V5.zip)（[v2026.12.18 发布页](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/tag/v2026.12.18)）
 
 ---
 

@@ -2,7 +2,7 @@
 
 适用于 Windows x64 的 Tonga BFV beta 1.0.0 客户端。当好友或云服的房间已经上线，但服务器目录超过 100 条、在浏览器里反复刷新或搜索都找不到排在后面的房间时，使用本分页版启动器即可解决。
 
-- **下载地址**：[Tonga-AllPages-1.0.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip)（[v2026.12.18 发布页](https://github.com/mkswel/Tonga-fix-2026/releases/tag/v2026.12.18)）
+- **下载地址**：[Tonga-AllPages-1.0.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Tonga-AllPages-1.0.zip)（[v2026.12.18 发布页](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/tag/v2026.12.18)）
 
 ---
 

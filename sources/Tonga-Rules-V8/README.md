@@ -1,6 +1,6 @@
 # Tonga.dll V8 · 源码构建说明
 
-本目录包含 [Tonga-Loadout-V8.zip](https://github.com/mkswel/Tonga-fix-2026/releases/download/v2026.12.20/Tonga-Loadout-V8.zip) 的全部补丁源码与逐级构建脚本，涵盖武器与配件菜单修复、本地配装保存、突破模式初始兵力及五项房间规则同步。
+本目录包含 [Tonga-Loadout-V8.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.20/Tonga-Loadout-V8.zip) 的全部补丁源码与逐级构建脚本，涵盖武器与配件菜单修复、本地配装保存、突破模式初始兵力及五项房间规则同步。
 
 ---
 
