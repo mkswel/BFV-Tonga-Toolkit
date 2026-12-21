@@ -1,7 +1,7 @@
 # Tonga.dll V5 · 部署菜单武器与配件列表修复（轻量旧版）
 
 > [!NOTE]
-> **[Tonga.dll V8](Loadout-V8.md) 已完整包含 V5 的全部菜单修复**，并新增本地配装保存、突破模式兵力修复与房间规则同步。绝大多数玩家请直接使用 V8；仅当你只需要最精简的部署菜单修复时，再选用本版本。
+> 最新版 **[Tonga.dll V9](Admin-V9.md)** 与稳定版 **[Tonga.dll V8](Loadout-V8.md)** 均已完整包含 V5 的全部菜单修复，并新增本地配装保存、突破模式兵力、房间规则及房主管理修复。绝大多数玩家请直接使用新版；仅当你只需要最精简的部署菜单修复时，再选用本版本。
 
 - **下载地址**：[Tonga-Loadout-V5.zip](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/download/v2026.12.18/Tonga-Loadout-V5.zip)（[v2026.12.18 发布页](https://github.com/mkswel/BFV-Tonga-Toolkit/releases/tag/v2026.12.18)）
 
@@ -55,5 +55,5 @@ Get-FileHash -Algorithm SHA256 -LiteralPath "$env:APPDATA\TONGA\Tonga.dll"
 ## 适用边界
 
 - V5 **仅修复**部署界面的武器与配件列表空白问题。
-- 如需**换房/重启后保留配装**、**突破模式初始兵力倍率**及**房间规则同步**，请升级至 [Tonga.dll V8](Loadout-V8.md)。
+- 如需**换房/重启后保留配装**、**突破模式初始兵力倍率**、**房间规则同步**或**房主换边/踢人机修复**，请升级至 [Tonga.dll V9](Admin-V9.md)（或稳定版 [V8](Loadout-V8.md)）。
 - 主菜单离线功能不在 V5 修复范围内。
